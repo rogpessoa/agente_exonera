@@ -3,3 +3,13 @@ venv
 bot_domContatos.py
 bot_dom.py
 novo_enviar_whats.py
+registro.db
+registro*.db
+*.pdf
+credenciais*.json
+service-account*.json
+__pycache__/
+.pytest_cache/
+*.lock
+*.zip
+conferencia_glpi.csv
